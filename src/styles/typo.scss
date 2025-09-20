@@ -1,0 +1,76 @@
+$font-family-base: "Montserrat", sans-serif;
+$font-weight-regular: 400;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+$font-size-p1: 14px;
+$font-size-p2: 16px;
+$font-size-h1: 32px;
+$font-size-h2: 16px;
+$font-size-h3: $font-size-p1;
+
+@font-face {
+  font-family: "Montserrat";
+  font-weight: 400;
+  src: local("Montserrat"), url("/fonts/Montserrat-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-weight: $font-weight-semibold;
+  src: local("Montserrat"), url("/fonts/Montserrat-SemiBold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-weight: $font-weight-bold;
+  src: local("Montserrat"), url("/fonts/Montserrat-Bold.ttf") format("truetype");
+}
+
+
+@mixin base-font {
+  font-family: $font-family-base;
+  font-style: normal;
+  font-size: $font-size-p1;
+  font-weight: $font-weight-regular;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+@mixin font-p1-reg {
+  @include base-font;
+}
+
+@mixin font-p1-med {
+  @include base-font;
+  font-weight: $font-weight-semibold;
+}
+
+@mixin font-p2-reg {
+  @include base-font;
+  font-size: $font-size-p2;
+}
+
+@mixin font-p2-med {
+  @include base-font;
+  font-size: $font-size-p2;
+  font-weight: $font-weight-semibold;
+}
+
+@mixin font-h1 {
+  @include base-font;
+  font-size: $font-size-h1;
+  font-weight: $font-weight-bold;
+}
+
+@mixin font-h2 {
+  @include base-font;
+  font-size: $font-size-h2;
+  font-weight: $font-weight-semibold;
+  line-height: 140%;
+}
+
+@mixin font-h3 {
+  @include base-font;
+  font-weight: $font-weight-semibold;
+}

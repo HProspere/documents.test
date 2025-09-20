@@ -1,0 +1,31 @@
+$theme-black: #000000;
+$theme-white: #ffffff;
+$theme-dark: #212529;
+$theme-secondary: #6c757d;
+$theme-light: #f8f9fa;
+
+$theme-gray-1: #fbfbfb;
+$theme-gray-2: #fdfdfd;
+$theme-gray-13: #e0e0e0;
+$theme-gray-63: #a1a1a1;
+
+$theme-danger: #dc3545;
+$theme-blue-500: #0d6efd;
+$theme-gray-200: #e9ecef;
+
+$theme-black-opacity-10: #0000001a;
+
+$theme-shadow-10: 0px 0px 10px 0px $theme-black-opacity-10;
+$theme-shadow-10-hover: 0px 0px 10px 3px $theme-black-opacity-10;
+$theme-shadow-10-click: 0px 0px 5px 0px $theme-black-opacity-10;
+
+$font-white: $theme-light;
+$font-black: $theme-black;
+$font-dark: $theme-dark;
+$font-standard: $theme-secondary;
+
+$background-white: $theme-white;
+$background-light: $theme-gray-1;
+$background-middle: $theme-gray-2;
+
+$stub-gray: $theme-gray-63;
